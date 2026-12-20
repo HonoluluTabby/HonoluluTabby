@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hello, I'm HonoluluTabby 🙌
 
-<!--
-**HonoluluTabby/HonoluluTabby** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building cool things on the internet. Android developer.
 
-Here are some ideas to get you started:
+**Daily drivers:** `Python & Django` · `TypeScript` · `Rust & WebAssembly` · `Elixir` · `Dart`
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Away from the keyboard
+
+- Into retro computing
+- Happiest with a coffee and a blank page
+
+### Currently
+
+- 🔨 Building a weekend experiment
+- 📚 Learning OCaml and Rust
+- 🧪 Exploring performance
+
+### Who am I
+
+- 🌱 Learning French and Lithuanian
+- 💬 Ask me about distributed systems
+
+_Feel free to reach out if something here resonates._
